@@ -4,7 +4,7 @@ Report concerns about the current `main` branch or a package built from it. Incl
 
 ## Contact the maintainer privately
 
-Use **Security and quality → Report a vulnerability** on the [repository](https://github.com/Echo-Scorpion/manufacturing-quantities) when that control is available. If it is unavailable, use the private channel through which the maintainer provided access. If you have no private channel, open a blank issue titled **Private security contact requested** asking for one. Include no details of the problem in that issue.
+[Report a vulnerability privately on GitHub](https://github.com/Echo-Scorpion/manufacturing-quantities/security/advisories/new). If you cannot use the form, contact the maintainer through an existing private channel. If you have no such channel, open an issue titled **Private security contact requested** and include no details of the problem.
 
 Keep sensitive reports out of public issues, discussions, pull requests and logs. Never share credentials, private supplier data, live order identifiers or a real database. Give the maintainer time to reproduce the issue, agree on a fix and coordinate disclosure.
 

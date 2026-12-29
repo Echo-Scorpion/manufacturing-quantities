@@ -1,5 +1,7 @@
 # Manufacturing Quantities
 
+[![Verify quantities on main](https://github.com/Echo-Scorpion/manufacturing-quantities/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Echo-Scorpion/manufacturing-quantities/actions/workflows/verify.yml) · [Apache-2.0](LICENSE)
+
 A buyer needs **25 pieces**. A box holds 12, and the supplier sells boxes in pairs. Three boxes cover demand with 11 pieces left over. The fourth adds 12 more. The smallest permitted purchase is **4 boxes, 48 pieces, 23 extra**.
 
 This library sizes purchases, explains the excess and replays the evidence after supplier terms change. Use it for purchasing previews, receiving checks and comparisons between runtimes. All examples are fictional.
@@ -19,7 +21,15 @@ Both commands return the following JSON.
 {"status":"sized","version":"A-12","required":"25","whole_packs":3,"order_packs":4,"received":"48","overage":"23"}
 ```
 
-Try `python app.py --explain examples/01-pairs-of-boxes` to see why the previous legal purchase provides only 24. Exactly 24 pieces need two boxes. [One quintillionth above 24](examples/11-just-over-a-pack/input.json) needs four. Supply quantities as decimal strings so that this distinction survives parsing.
+Try `python app.py --explain examples/01-pairs-of-boxes` to see why the previous legal purchase provides only 24 pieces. Substitute any of these example directories in either command.
+
+| Example | Demand in pieces | Decision |
+| --- | --- | --- |
+| [15 · Exact pair](examples/15-exact-multiple/input.json) | `24.000` | [2 boxes, 24 planned pieces](expected/15-exact-multiple.json) |
+| [11 · Just above a pair](examples/11-just-over-a-pack/input.json) | `24.000000000000000001` | [4 boxes, 48 planned pieces](expected/11-just-over-a-pack.json) |
+| [09 · Two current agreements](examples/09-two-current-rules/input.json) | `25` | [Review required](expected/09-two-current-rules.json) with `ambiguous_terms` and no recommendation |
+
+The first two requests differ by one quintillionth of a piece. Supply quantities as decimal strings to preserve that difference. In the last case the buyer must resolve which agreement applies before ordering.
 
 ### Purchasing and inventory
 
@@ -89,6 +99,8 @@ python -m tools.review
 
 The first command only checks structure. The next two compare each CLI against the examples in isolated processes. The last batches independent packets to shorten the feedback loop.
 
+The [full conformance check](docs/VERIFICATION.md#what-the-checks-cover) compares each calculator against 19,602 independently derived answers. A deliberately unsafe floating-point calculation misses 65 of 240 synthetic boundary cases. That count demonstrates why exact inputs matter. It cannot estimate a production error rate.
+
 * [Consumer guide](docs/GUIDE.md) includes Python and TypeScript examples, approval evidence, partial receipts and recovery.
 * [Build and packaging](docs/BUILD.md) covers dependencies, clean builds, local packages and checksums.
 * [Conformance](docs/VERIFICATION.md) describes the independent oracle, changed histories, failure tests and Rust checks.
@@ -96,7 +108,10 @@ The first command only checks structure. The next two compare each CLI against t
 
 ## Original reference cases
 
-These inputs, answers and the standalone checker retain their original bytes. See [the extended cases](docs/CASES.md) for repeating ratios, split increments, minimums, supplier changes and range limits.
+See [the extended cases](docs/CASES.md) for repeating ratios, split increments, minimums, supplier changes and range limits.
+
+<details>
+<summary>Inputs and expected answers for the first 15 cases</summary>
 
 | Example | Input files | Expected JSON |
 | --- | --- | --- |
@@ -115,6 +130,8 @@ These inputs, answers and the standalone checker retain their original bytes. Se
 | [13-negative-tie](examples/13-negative-tie/) | [input.json](examples/13-negative-tie/input.json) | [Answer](expected/13-negative-tie.json) |
 | [14-no-negative-zero](examples/14-no-negative-zero/) | [input.json](examples/14-no-negative-zero/input.json) | [Answer](expected/14-no-negative-zero.json) |
 | [15-exact-multiple](examples/15-exact-multiple/) | [input.json](examples/15-exact-multiple/input.json) | [Answer](expected/15-exact-multiple.json) |
+
+</details>
 
 ## License
 
