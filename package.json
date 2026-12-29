@@ -1,0 +1,27 @@
+{
+  "name": "manufacturing-quantities",
+  "version": "0.1.0",
+  "description": "Exact supplier pack sizing, stock replay and decision validation for manufacturing",
+  "license": "Apache-2.0",
+  "repository": {"type": "git", "url": "git+https://github.com/Echo-Scorpion/manufacturing-quantities.git"},
+  "homepage": "https://github.com/Echo-Scorpion/manufacturing-quantities#readme",
+  "bugs": {"url": "https://github.com/Echo-Scorpion/manufacturing-quantities/issues"},
+  "keywords": ["manufacturing", "inventory", "procurement", "exact-arithmetic", "units"],
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "bin": { "quantity-check": "./cli.mjs" },
+  "files": [
+    "dist/*.js", "dist/*.d.ts", "cli.mjs", "SPEC.md", "LICENSE", "NOTICE", "THIRD_PARTY.md",
+    "demo/receiving.json", "demo/fractional.json", "docs/CASES.md",
+    "docs/GUIDE.md", "docs/BUILD.md", "docs/VERIFICATION.md", "CONTRIBUTING.md", "SECURITY.md",
+    "examples/*/input.json", "expected/*.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "tsc -p tsconfig.json && node tools/build-demo.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}

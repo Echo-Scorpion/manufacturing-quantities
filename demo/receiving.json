@@ -1,0 +1,76 @@
+{
+  "lines": [
+    {
+      "id": "WO-1",
+      "site": "P1",
+      "need_by": "2026-06-10",
+      "demand_revision": "BOM-1",
+      "supply_revision": "ST-1",
+      "packet": {
+        "operation": "order",
+        "quantity": "25",
+        "unit": "EA",
+        "stock_unit": "EA",
+        "conversion": null,
+        "part": "0007",
+        "supplier": "A",
+        "as_of": "2026-06-01",
+        "terms": [
+          {
+            "version": "A-12",
+            "part": "0007",
+            "supplier": "A",
+            "stock_unit": "EA",
+            "effective": "2026-01-01",
+            "per_pack": "12",
+            "multiple": 2
+          }
+        ]
+      },
+      "coverage": {
+        "builds": "5",
+        "per_build": "4",
+        "yield": "0.80",
+        "on_time": "0",
+        "late": "0"
+      }
+    }
+  ],
+  "events": [
+    {
+      "event_id": "R1",
+      "kind": "receipt",
+      "at": "2026-06-05T09:00:00Z",
+      "lot": "LT1",
+      "location": "B1",
+      "packs": 2,
+      "held": "6"
+    },
+    {
+      "event_id": "C1",
+      "kind": "clear",
+      "at": "2026-06-05T10:00:00Z",
+      "receipt_id": "R1",
+      "unit": "EA",
+      "quantity": "6"
+    },
+    {
+      "event_id": "R2",
+      "kind": "receipt",
+      "at": "2026-06-07T08:00:00Z",
+      "lot": "LT2",
+      "location": "B2",
+      "packs": 2,
+      "held": "0"
+    },
+    {
+      "event_id": "X1",
+      "kind": "return",
+      "at": "2026-06-08T08:00:00Z",
+      "receipt_id": "R2",
+      "unit": "EA",
+      "quantity": "12",
+      "from": "usable"
+    }
+  ]
+}

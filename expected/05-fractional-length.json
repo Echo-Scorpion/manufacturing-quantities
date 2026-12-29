@@ -1,0 +1,9 @@
+{
+  "status": "sized",
+  "version": "cut",
+  "required": "15/4",
+  "whole_packs": 2,
+  "order_packs": 3,
+  "received": "15/2",
+  "overage": "15/4"
+}

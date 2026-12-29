@@ -1,0 +1,24 @@
+name: Propose a change
+description: Discuss a new unit, commercial policy or integration.
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional examples. Never attach a live agreement, ledger, export or access credential.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Who needs this change and what decision will it support?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example and boundary
+      description: Include one worked result and a nearby case that should behave differently.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Compatibility and alternatives
+      description: Which callers, approvals, stored decisions, reader versions or packaging steps could change?

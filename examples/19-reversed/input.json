@@ -1,0 +1,12 @@
+{
+  "operation": "adjust",
+  "quantity": "1",
+  "unit": "FT",
+  "stock_unit": "YD",
+  "conversion": {
+    "source": "YD",
+    "target": "FT",
+    "numerator": 3,
+    "denominator": 1
+  }
+}

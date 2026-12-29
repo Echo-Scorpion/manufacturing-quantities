@@ -1,0 +1,39 @@
+{
+  "line": {
+    "id": "L-1",
+    "site": "P1",
+    "need_by": "2026-06-10",
+    "demand_revision": "BOM-1",
+    "supply_revision": "ST-1",
+    "packet": {
+      "operation": "order",
+      "part": "P",
+      "supplier": "A",
+      "as_of": "2026-06-01",
+      "unit": "EA",
+      "stock_unit": "EA",
+      "quantity": "1.1",
+      "terms": [
+        {
+          "part": "P",
+          "supplier": "A",
+          "version": "half-piece",
+          "effective": "2026-01-01",
+          "stock_unit": "EA",
+          "per_pack": "0.5",
+          "multiple": 1
+        }
+      ]
+    }
+  },
+  "arithmetic": {
+    "status": "sized",
+    "version": "half-piece",
+    "required": "11/10",
+    "whole_packs": 3,
+    "order_packs": 3,
+    "received": "3/2",
+    "overage": "2/5"
+  },
+  "plan": {"status": "review", "code": "fractional_piece_receipt"}
+}

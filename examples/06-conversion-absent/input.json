@@ -1,0 +1,21 @@
+{
+  "operation": "order",
+  "quantity": "3750",
+  "unit": "MM",
+  "stock_unit": "M",
+  "conversion": null,
+  "part": "0007",
+  "supplier": "A",
+  "as_of": "2026-06-01",
+  "terms": [
+    {
+      "version": "cut",
+      "part": "0007",
+      "supplier": "A",
+      "stock_unit": "M",
+      "effective": "2026-01-01",
+      "per_pack": "2.5",
+      "multiple": 3
+    }
+  ]
+}

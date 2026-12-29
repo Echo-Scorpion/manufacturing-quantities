@@ -1,0 +1,35 @@
+name: Report an incorrect decision or a bug
+description: Reproduce a sizing, inventory, replay, packaging or runtime problem.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use fictional data only. For a sensitive issue, follow the [security policy](https://github.com/Echo-Scorpion/manufacturing-quantities/security/policy).
+  - type: input
+    id: version
+    attributes:
+      label: Revision and environment
+      placeholder: Commit or version, operating system and runtime versions
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Give a command and minimal fictional input or name a reference example. Include agreement dates, units and approval scope if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result and reasoning
+      description: Show the arithmetic or explain which review should block the purchase.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Observed result and impact
+      description: Include separate runtime results where possible. Remove local paths and sensitive information.
+    validations:
+      required: true

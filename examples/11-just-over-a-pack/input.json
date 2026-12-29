@@ -1,0 +1,21 @@
+{
+  "operation": "order",
+  "quantity": "24.000000000000000001",
+  "unit": "EA",
+  "stock_unit": "EA",
+  "conversion": null,
+  "part": "0007",
+  "supplier": "A",
+  "as_of": "2026-06-01",
+  "terms": [
+    {
+      "version": "A-12",
+      "part": "0007",
+      "supplier": "A",
+      "stock_unit": "EA",
+      "effective": "2026-01-01",
+      "per_pack": "12",
+      "multiple": 2
+    }
+  ]
+}

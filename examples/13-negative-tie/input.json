@@ -1,0 +1,12 @@
+{
+  "operation": "adjust",
+  "quantity": "-2355",
+  "unit": "MM",
+  "stock_unit": "M",
+  "conversion": {
+    "source": "MM",
+    "target": "M",
+    "numerator": 1,
+    "denominator": 1000
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "operation": "order",
+  "quantity": "4.2",
+  "unit": "M",
+  "stock_unit": "M",
+  "conversion": null,
+  "part": "0007",
+  "supplier": "A",
+  "as_of": "2026-06-01",
+  "terms": [
+    {
+      "version": "ROLL",
+      "part": "0007",
+      "supplier": "A",
+      "stock_unit": "M",
+      "effective": "2026-01-01",
+      "per_pack": "0.7",
+      "multiple": 2
+    }
+  ]
+}

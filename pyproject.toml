@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manufacturing-quantities"
+version = "0.1.0"
+description = "Exact pack decisions, demand evidence and local receipt replay"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY.md"]
+keywords = ["manufacturing", "procurement", "inventory", "units", "packaging"]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Echo-Scorpion/manufacturing-quantities"
+Documentation = "https://github.com/Echo-Scorpion/manufacturing-quantities/blob/main/docs/GUIDE.md"
+Issues = "https://github.com/Echo-Scorpion/manufacturing-quantities/issues"
+
+[project.scripts]
+quantity-plan = "manufacturing_quantities.cli:main"
+
+[tool.setuptools]
+packages = ["manufacturing_quantities"]
+include-package-data = false

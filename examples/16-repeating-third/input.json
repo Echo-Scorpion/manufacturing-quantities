@@ -1,0 +1,13 @@
+{
+  "operation": "adjust",
+  "quantity": "1",
+  "unit": "FT",
+  "stock_unit": "YD",
+  "conversion": {
+    "source": "FT",
+    "target": "YD",
+    "numerator": 1,
+    "denominator": 3,
+    "version": "foot-yard-1"
+  }
+}

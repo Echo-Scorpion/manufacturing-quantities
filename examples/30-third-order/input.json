@@ -1,0 +1,27 @@
+{
+  "operation": "order",
+  "quantity": "1",
+  "unit": "FT",
+  "stock_unit": "YD",
+  "conversion": {
+    "source": "FT",
+    "target": "YD",
+    "numerator": 1,
+    "denominator": 3,
+    "version": "foot-yard-1"
+  },
+  "part": "0007",
+  "supplier": "A",
+  "as_of": "2026-06-01",
+  "terms": [
+    {
+      "version": "YARD",
+      "part": "0007",
+      "supplier": "A",
+      "stock_unit": "YD",
+      "effective": "2026-01-01",
+      "per_pack": "0.1",
+      "multiple": 1
+    }
+  ]
+}

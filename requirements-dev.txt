@@ -1,0 +1,4 @@
+# Tooling for the local checks. The Python library has no runtime dependencies.
+setuptools==80.9.0
+mypy==1.19.1
+ruff==0.14.10

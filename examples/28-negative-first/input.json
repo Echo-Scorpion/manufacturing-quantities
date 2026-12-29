@@ -1,0 +1,11 @@
+{
+  "operation": "order",
+  "quantity": "-1",
+  "unit": "M",
+  "stock_unit": "EA",
+  "conversion": null,
+  "part": "0007",
+  "supplier": "A",
+  "as_of": "2026-06-01",
+  "terms": []
+}

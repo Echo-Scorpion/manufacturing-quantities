@@ -1,0 +1,28 @@
+{
+  "operation": "order",
+  "quantity": "18500",
+  "unit": "G",
+  "stock_unit": "KG",
+  "conversion": {
+    "source": "G",
+    "target": "KG",
+    "numerator": 1,
+    "denominator": 1000,
+    "version": "mass-1"
+  },
+  "part": "0007",
+  "supplier": "A",
+  "as_of": "2026-06-01",
+  "terms": [
+    {
+      "version": "SACK",
+      "part": "0007",
+      "supplier": "A",
+      "stock_unit": "KG",
+      "effective": "2026-01-01",
+      "per_pack": "10",
+      "multiple": 2,
+      "basis": "nominal"
+    }
+  ]
+}

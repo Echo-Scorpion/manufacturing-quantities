@@ -1,0 +1,9 @@
+{
+  "status": "sized",
+  "version": "NOW",
+  "required": "25",
+  "whole_packs": 3,
+  "order_packs": 4,
+  "received": "48",
+  "overage": "23"
+}

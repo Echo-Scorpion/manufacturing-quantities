@@ -1,0 +1,39 @@
+{
+  "operation": "order",
+  "quantity": "25",
+  "unit": "EA",
+  "stock_unit": "EA",
+  "conversion": null,
+  "part": "0007",
+  "supplier": "A",
+  "as_of": "2026-06-02",
+  "terms": [
+    {
+      "version": "A-20",
+      "part": "0007",
+      "supplier": "A",
+      "stock_unit": "EA",
+      "effective": "2026-06-02",
+      "per_pack": "20",
+      "multiple": 1
+    },
+    {
+      "version": "A-5",
+      "part": "0007",
+      "supplier": "A",
+      "stock_unit": "EA",
+      "effective": "2026-06-01",
+      "per_pack": "5",
+      "multiple": 2
+    },
+    {
+      "version": "A-12",
+      "part": "0007",
+      "supplier": "A",
+      "stock_unit": "EA",
+      "effective": "2026-01-01",
+      "per_pack": "12",
+      "multiple": 2
+    }
+  ]
+}
