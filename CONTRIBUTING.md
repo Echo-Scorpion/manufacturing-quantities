@@ -2,6 +2,8 @@
 
 Start with the [purchase example](README.md) and [v1 contract](SPEC.md). Use only fictional parts, suppliers and events in reports and tests. Keep personal details, access credentials, real ledgers and commercial terms out of the repository. See [security reporting](SECURITY.md) for sensitive problems.
 
+See the [code of conduct](https://github.com/Echo-Scorpion/manufacturing-quantities/blob/main/CODE_OF_CONDUCT.md) for respectful review and how to report abuse.
+
 ## Propose a change
 
 1. Describe the business operation, expected unit and smallest valid result. For a disputed purchase, give the next smaller legal count and show why it fails.
